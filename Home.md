@@ -1,1 +1,1 @@
-Hello World
+Welcome to the blog-universidad wiki!
