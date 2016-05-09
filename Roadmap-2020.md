@@ -1,6 +1,6 @@
 Hola mundo!
 
-![Este es el documento al que queremos llegar](http://imgur.com/1mmHbCS)
+![Este es el documento al que queremos llegar](http://i.imgur.com/1mmHbCS.png)
 
 En el area de desarrollo ya se trabajo un wireframe para desarrollar el objetivo
 
